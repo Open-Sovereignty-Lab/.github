@@ -14,7 +14,7 @@ We develop open-source resources that give communities **technical sovereignty**
 
 ## Current Projects
 
-### 🏛️ [Tribal Data Sovereignty Cloud Playbook](https://github.com/OpenSovereigntyLab/playbook)
+### 🏛️ [Tribal Data Sovereignty Cloud Playbook](https://github.com/Open-Sovereignty-Lab/playbook)
 A comprehensive framework helping Tribal Nations adopt major cloud platforms (AWS, Azure, GCP, Salesforce) without ceding sovereign control over their data. Includes Terraform templates, legal addendums, policy documents, and cost modeling tools.
 
 *Status: Under active development — full release coming 2026*
